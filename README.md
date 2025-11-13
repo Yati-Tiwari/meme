@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Meme Template Viewer 
 
 ## Project Overview
@@ -248,3 +249,6 @@ Click card to open full size image or generate meme with text
 Pagination or infinite scroll for large lists
 
 
+=======
+# web
+>>>>>>> 80fddbd4318b446e4fb2851ff90f02bd05612abb
