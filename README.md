@@ -125,7 +125,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-gray-100 p-6">
       <div className="max-w-6xl mx-auto">
-        <h1 className="text-3xl font-bold mb-6 text-center">Meme Template Viewer 😄</h1>
+        <h1 className="text-3xl font-bold mb-6 text-center">Meme Template Viewer </h1>
 
         <div className="flex justify-center mb-6">
           <Search searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
